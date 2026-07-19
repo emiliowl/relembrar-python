@@ -66,3 +66,34 @@ new_dictionary = {
     "items": [{"name": "wand", "damage": 10}, {"name": "cloack", "defense": 5}],
 }
 print(new_dictionary)
+
+fruits_dictionary = {
+    "Fruta 1": "Banana",
+    "Fruta 2": "Maçã",
+    "Fruta 3": "Manga",
+    "Fruta 4": "Melancia"
+}
+print(fruits_dictionary)
+
+fruits_list = list()
+fruits_list.append("Banana")
+fruits_list.append("Maçã")
+fruits_list.append("Manga")
+fruits_list.append("Melancia")
+print(fruits_list)
+
+list_fruits = (["Banana", "Maçã", "Manga", "Melancia"])
+print(list_fruits)
+
+print(fruits_dictionary.keys())
+
+for fruit in fruits_dictionary.values():
+    print(fruit)
+print("2807231879123789312789128973297812789312978")
+
+position_fruit = 0
+while position_fruit <= 3:
+    valores_frutas = list(fruits_dictionary.values())
+    print(position_fruit)
+    print(valores_frutas[position_fruit])
+    position_fruit += 1
